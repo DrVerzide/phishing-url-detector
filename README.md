@@ -1,5 +1,9 @@
 # phishing-url-detector
 
+[![CI](https://github.com/DrVerzide/phishing-url-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/DrVerzide/phishing-url-detector/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A machine-learning classifier that flags **phishing URLs** using only lexical features of the URL string — no network requests to the suspicious site are ever made. Built with scikit-learn (RandomForest) as an end-to-end reproducible pipeline: dataset generation → feature extraction → training → prediction.
 
 This project sits at the intersection of **cybersecurity and ML**: the features encode real-world phishing tradecraft (brand-in-subdomain, `@`-tricks, raw IP hosts, punycode homoglyphs, throwaway TLDs), and the model learns how they combine.
